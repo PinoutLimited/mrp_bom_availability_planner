@@ -3,7 +3,7 @@
     "summary": "Calculate how many finished products can be produced from current BoM component stock.",
     "version": "17.0.1.0.0",
     "category": "Manufacturing/Manufacturing",
-    "author": "Pinout LTD",
+    "author": "Pinout Limited",
     "license": "Other OSI approved licence",
     "depends": ["mrp", "stock", "web"],
     "data": [
